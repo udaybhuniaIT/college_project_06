@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+    <style>
+       body {
+            background: linear-gradient( to right, rgb(238, 234, 234),rgb(125, 125, 117),rgb(98, 101, 98));
+       }
+        .body-img {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background-image: url("https://picsum.photos/1200/800");
+            background-size: cover;
+            background-position: center;
+        }
+        .h1 {
+            text-align: center;
+            color:#eefe06ec
+        }
+       .name-email-box  {
+            padding: 2px;
+            width: 349px;
+            background-color: #e3dfd9;
+            border-radius: 5px;
+            margin: 0 auto;
+        }
+
+        .text-line {
+            text-align: center;
+            padding: 10px;
+            width: 400px;
+            border: 5px solid rgb(0, 0, 0);
+            background-color: rgb(142, 144, 141);
+            border-radius: 5px;
+            margin: 0 auto;
+        }
+        .btn {
+            width: 100px;
+            height: 30px;
+            background-color: rgb(0, 0, 0);
+            color: #ffffff;
+            border-radius: 6px;
+        }
+        .google-box {
+            
+            text-align: center;
+        }
+        .blue {color: blue;}
+        .red {color: red;}
+        .yellow {color: yellow;}
+        .green {color: green;}
+
+        .search {
+            width: 400px;
+            height: 37px;
+            border-radius: 5px;
+            transform: translateY(20px);
+        }
+        .h2 {
+            text-align: center;
+            color: rgb(0, 0, 0);
+            transform: translateY(8px);
+        }
+    
+        .name-email-sign-box {
+            padding: 45px;
+            width: 350px;
+            border: 1px solid rgb(8, 13, 90);
+            background-color: #e3dfd9;
+            border-radius: 5px;
+         
+        }
+        .name-box {
+            width: 160px;
+            text-align: center;
+            border: 1px solid rgb(8, 13, 90);
+            border-radius: 5px;
+          
+        }
+
+        .email-box {
+            width: 335px;
+            text-align: center;
+             border: 1px solid rgb(8, 13, 90);
+            border-radius: 5px;
+          
+        }
+        .sign-up {
+            width: 335px;
+            text-align: center;
+            background-color: rgb(33, 14, 206);
+            color: #ffffff;
+            border: none;
+            padding: 15px;
+            border-radius: 8px;
+            cursor: pointer;
+            transform: translateY(20px);
+          
+        }
+        
+        .ln {
+            color: rgb(0, 0, 0);
+            margin: 0cm;
+        }
+        .user-box {
+            padding: 31px;
+            width: 6cm;
+            background-color: #e3dfd9;
+            transform: translate(120px);
+
+        }
+        .pasa-pasi {
+            display: flex;
+            gap: 20px;
+            align-items:flex-start;
+        }
+        .request-btn {
+            background-color: #010100ec;
+            color: #e3dfd9;
+            transform: translateY(20px);
+             width: 100px;
+            height: 30px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        .schedule-btn {
+            background-color: #010100a8;
+            color: #e3dfd9;
+            transform: translateY(20px);
+             width: 100px;
+            height: 30px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+    <body>
+    <img class="body-img" src="https://picsum.photos/1200/800">
+      <h1 class="h1"> Exercises</h1>
+        <button onclick="photo()" style="position: fixed; top: 10px; right: 10px; z-index: 100; padding: 10px; cursor: pointer;">photo cheng</button>
+        <script>
+            let photos = [
+                
+                 "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200",
+                    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200",
+                    "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=1200",
+                    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200",
+                    "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200"
+            ]; let current = 0;
+            function photo() {
+                current++;
+                if (current >= photos.length) {
+                    current = 0;
+                }
+                document.querySelector('.body-img').src = photos[current];
+            }
+        </script>
+      <div class="text-line">
+      <h3>8a. create 2 texr boxes and put them on<br>separate lines <span style="color: rgb(105, 102, 100);">(using display: block)</span></h3>
+        <div class="name-email-box">
+         <input class="box" type="text" placeholder="name">
+        <input class="box" type="email" placeholder="Email">
+  </div>
+      </div>
+      <div class="text-line">
+        <h3>8b. create a paragraph and 2 buttons <br> and place them on separate lines<span style="color: rgb(105, 102, 100);">(using 
+            <br>width,display: inlin-block and vertical-align: middle)</span></h3>
+
+            <div class="yes-no">
+                <h5>Thanks for chatting with our customer support. 
+                    <br>Would you like to take our quick survey?</h5>
+                <button class="btn">Yes</button>
+                <button class="btn">No</button>
+            </div>
+      </div>
+                <div style="display: flex; gap: 30px;">
+                <h3>8c. Download Google's logo and create the google.com shearch form
+                <br>.We created the text box in exercise 7e <br>.For now, position the logo<br>with margin 
+                <span style="color: rgb(105, 102, 100);">(
+                    we'll learn better ways to do this later)</h3>
+                    <div class="google-box" style="margin-top: 50px;">
+                         <h1>
+                <span class="blue">G</span>
+                <span class="red">o</span>
+                <span class="yellow">o</span>
+                <span class="blue">g</span>
+                <span class="green">l</span>
+                <span class="red">e</span>
+                </h1>
+
+                <from action="https://www.google.com/search" method="get">
+                            <input class="search"
+                            type="search"name="p"
+                            placeholder="search google or type a URL">
+                </from>               
+                    </div>
+                    </div>
+                    </span>
+
+                    <h2 class="h2">Challenge Exercises</h2>
+
+                     <h3>Recreate the following design:<br>8d. Sign up form</h3>
+                    <div class="pasa-pasi">
+                        <div class="name-email-sign-box">
+                            <input class="box name-box" type="text" placeholder=" first name">
+                            <input class="box name-box" type="text" placeholder=" last name">
+                            <p><input class="box email-box" type="email" placeholder="Email"></p>
+                            <button class="box sign-up" type="submit">Sign Up</button>
+                        </div>
+                        <div class="col-8e">
+                            <h3>8e. User request-a-ride from</h3>
+                        <div class="user-box">
+                            <h2 class="ln">Request a Ride now</h2>
+                            <input class="user-input" type="text" placeholder="Enter pickup location">
+                            <p><input class="user-input" type="text" placeholder="Enter destination"></p>
+                            <br>
+                            <button class="request-btn" >Request now</button>
+                            <button class="schedule-btn">Schedulelater</button>
+                            </div>
+                        </div>
+                    
+    </body>
+</html>
+
+
